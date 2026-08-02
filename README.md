@@ -4,7 +4,7 @@ A fully responsive personal portfolio website built with semantic HTML5 and CSS3
 
 ## Design Rationale
 
-The portfolio uses a **slate & coral** color palette to create a warm, professional look. The background (`#f7f7f5`) keeps the page easy on the eyes, while the coral accent (`#ff6b57`) draws attention to key elements like the name, section headings, CTA buttons, and skill tags. A soft tint (`#ffe8e4`) is used for tag backgrounds to keep things subtle. The Inter font from Google Fonts was chosen for its clean, modern readability across all screen sizes.
+The portfolio uses a plum & gold color palette to create a rich, distinctive look. The deep plum background keeps the page easy on the eyes, while the gold accent draws attention to key elements like the name, section headings, CTA buttons, and skill tags. A soft plum tint is used for tag backgrounds and hover states to keep things subtle. The Inter font from Google Fonts was chosen for its clean, modern readability across all screen sizes.
 
 ## Layout Technique
 
